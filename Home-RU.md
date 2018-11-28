@@ -1,5 +1,16 @@
 ![](https://github.com/rapidsp/karen/blob/master/favicon.ico) **Authenticate It!**
 
+Содержание:
+
+[Назначение](https://github.com/rapidsp/karen/wiki/Home-RU/_edit#Назначение)
+
+[Реализация](https://github.com/rapidsp/karen/wiki/Home-RU/_edit#Реализация)
+
+[Требования](https://github.com/rapidsp/karen/wiki/Home-RU/_edit#Требования)
+
+[Установка](https://github.com/rapidsp/karen/wiki/Home-RU/Установка)
+
+
 # Назначение
 
 Портал для настройки по сети двухфакторной аутентификации на удаленных хостах (клиентах).
