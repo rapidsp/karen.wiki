@@ -12,4 +12,12 @@
 
 ## Сервер.
 ОС Debian - протестировано.
-Установленные пакеты.
+
+Установленные пакеты:
+* apache2
+* libapache2-mod-php
+* php
+* postgresql
+* php-ssh2
+* sudo
+* php-pgsql
