@@ -1,6 +1,13 @@
 # Настройка OpenSSL для работы с двухфакторной аутентификацией.
 
-Устанавливаем пакеты pcscd, libccid, openssl, xca, libengine-pkcs11-openssl, libengine-pkcs11-openssl1.1, libpam-pkcs11
+Устанавливаем пакеты 
+* pcscd
+* libccid
+* openssl
+* xca
+* libengine-pkcs11-openssl
+* libengine-pkcs11-openssl1.1
+* libpam-pkcs11
 
 Замечание: пакет libengine-pkcs11-openssl в репозиториях представлен в двух версиях. Устанавливались оба.
 
